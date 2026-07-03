@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: #1B1E21;
+  color: #EDEEEF;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: contain;
+}
+
+input, select, textarea {
+  background: #24282C;
+  border: 1px solid #383D42;
+  color: #EDEEEF;
+}
+input::placeholder, textarea::placeholder {
+  color: #6b7076;
+}
